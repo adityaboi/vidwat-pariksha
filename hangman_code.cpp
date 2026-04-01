@@ -1,0 +1,387 @@
+#include <bits/stdc++.h>
+#include <ctime>
+#include <cstdlib>
+using namespace std;
+
+
+string name_picker(){
+vector<string> names = {
+	"vishvam",
+	"vishnuh",
+	"vashatkarah",
+	"bhutakrit",
+	"bhutabhrith"
+,	"bhutatma",
+	"bhutabhavanah",
+	"putatma",
+	"paramatma",
+	"avyayah",
+	"purushah",
+	"sakshi",
+	"kshetrajnah",
+	"aksharah",
+	"yogah",
+	"pradhana",
+	"purusheshvarah",
+	"narasimhavapuh",
+	"shriman",
+	"keshavah",
+	"purushottamah",
+	"sarvah",
+	"sharvah",
+	"shivah",
+	"sthanuh",
+	"bhutadih",
+	"nidhiravyayah",
+	"sambhavah",
+	"bhavanah",
+	"bhartah",
+	"prabhavah",
+	"prabhuh",
+	"ishvarah",
+	"svayambhuh",
+	"shambhuh",
+	"adityah",
+	"pushkarakshah",
+	"mahasvanah",
+	"vidhata",
+	"aprameyah",
+	"hrishikesha",
+	"padmanabhah",
+	"amaraprabhu",
+	"vishvakarma",
+	"manuh",
+	"tvashta",
+	"sthavishtah",
+	"sthaviro",
+	"dhruvah",
+	"agrahyah",
+	"shashvatah",
+	"krishnah",
+	"lohitakshah",
+	"pratardanah",
+	"prabhutah",
+	"pavitram",
+	"mangalam",
+	"ishanah",
+	"pranadah",
+	"pranah",
+	"jyeshthah",
+	"shreshthah",
+	"prajapatih",
+	"hiranyagarbhah",
+	"bhugarbhah",
+	"madhavah",
+	"madhusudanah",
+	"vikrami",
+	"dhanvi",
+	"medhavi",
+	"vikramah",
+	"kramah",
+	"anuttamah",
+	"duradharshah",
+	"kritajnah",
+	"kritih",
+	"atmavan",
+	"sureshah",
+	"sharanam",
+	"sharma",
+	"vishvaretah",
+	"prajabhavah",
+	"samvatsarah",
+	"vyalah",
+	"pratyayah",
+	"sarvadarshanah",
+	"sarveshvarah",
+	"siddhah",
+	"siddhih",
+	"sarvadih",
+	"achyutah",
+	"vrishakapih",
+	"ameyatma",
+	"vasuh",
+	"vasumanah",
+	"satyah",
+	"samatma",
+	"sammitah",
+	"samah",
+	"amoghah",
+	"pundarikakshah",
+	"vrishakarma",
+	"vrishakritih",
+	"rudrah",
+	"bahushirah",
+	"babhruh",
+	"vishvayonih",
+	"shuchishravah",
+	"amritah",
+	"sthanuh",
+	"vararohah",
+	"mahatapah",
+	"sarvagah",
+	"sarvavid",
+	"bhanu",
+	"vishvaksenah",
+	"janardanah",
+	"vedah",
+	"vedavit",
+	"avyangah",
+	"vedangah",
+	"kavih",
+	"lokadhyakshah",
+	"suradhyakshah",
+	"dharmadhyakshah",
+	"kritakritah",
+	"chaturatma",
+	"chaturvyuhah",
+	"chaturdamshtrah",
+	"chaturbhujah",
+	"bhrishnu",
+	"bhojanam",
+	"bhokta",
+	"sahishnuh",
+	"jagadadijah",
+	"anaghah",
+	"vijayah",
+	"jeta",
+	"punarvasuh",
+	"upendrah",
+	"vamanah",
+	"pramshuh",
+	"shuchih",
+	"urjitah",
+	"atindrah",
+	"sangrahah",
+	"sargah",
+	"dhritatma",
+	"niyamah",
+	"yamah",
+	"vedyah",
+	"vaidyah",
+	"sadayogi",
+	"viraha",
+	"madhuh",
+	"atindriyah",
+	"mahashaktih",
+	"mahadyutih",
+	"shriman",
+	"mahadridhrit",
+	"maheshvasah",
+	"mahibharta",
+	"shrinivasah",
+	"satamgatih",
+	"aniruddhah",
+	"suranandah",
+	"govindah",
+	"govidam",
+	"marichih",
+	"damanah",
+	"hamsah",
+	"suparnah",
+	"bhujagottamah",
+	"hiranyanabhah",
+	"sutapah",
+	"prajapatih",
+	"amrityuh",
+	"sarvadrik",
+	"simhah",
+	"sandhata",
+	"sandhiman",
+	"sthirah",
+	"durmarshanah",
+	"shasta",
+	"vishrutatma",
+	"surariha",
+	"guruh",
+	"gurutamah",
+	"dhama",
+	"satyah",
+	"satyaparayanah",
+	"abhiprayah",
+	"priyarhah",
+	"arhah",
+	"priyakrit",
+	"pritivardhanah",
+	"vihayasagatih",
+	"jyotih",
+	"suruchih",
+	"hutabhuk",
+	"vibhuh",
+	"ravih",
+	"virochanah",
+	"suryah",
+	"savita",
+	"ravilochanah",
+	"anantah",
+	"bhokta",
+	"sukhado",
+	"naikadah",
+	"agrajah",
+	"anirvinnah",
+	"sadamarshi",
+	"lokadhishthanam",
+	"adbhutah",
+	"sanat",
+	"sanatanatamah",
+	"kapilah",
+	"kapih",
+	"apyayah",
+	"svasti",
+	"svastikrit",
+	"svastibhuk",
+	"svastidakshinah",
+	"araudrah",
+	"kundali",
+	"chakri",
+	"vikrami",
+	"urjitashasanah",
+	"shabdatigah",
+	"shabdasahah",
+	"shishirah",
+	"sharvarikarah",
+	"akrurah",
+	"peshalah",
+	"dakshah",
+	"dakshinah",
+	"kshaminam",
+	"vidvattamah",
+	"vitabhayah",
+	"punyashravana",
+	"uttaranah",
+	"dushkritiha",
+	"punyah",
+	"duhswapna",
+	"viraha",
+	"rakshanah",
+	"santah",
+	"jivanah",
+	"paryavasthitah",
+	"anantarupah",
+	"anantashrih",
+	"jitamanyuh",
+	"bhayapahah",
+	"chaturashrah",
+	"gambhiratma",
+	"vidishah",
+	"vyadishah",
+	"dishah",
+	"anadih",
+	"lakshmih",
+	"suvirah",
+	"ruchirangadah",
+	"janano",
+	"bhimah",
+	"adharanilayah",
+	"dhata",
+	"pushpahasah",
+	"prajagarah",
+	"urdhvagah",
+	"satpathacharah",
+	"pranadah",
+	"pranavah",
+	"panah",
+	"pramanam",
+	"prananilayah",
+	"pranabhrit",
+	"pranajivanah",
+	"tattvam",
+	"tattvavit",
+	"ekatma",
+	"savita",
+	"prapitamaha",
+	"yajnah",
+	"yajnapatih",
+	"yajva",
+	"yajnangah",
+	"yajnavahanah",
+	"yajnabhrith",
+	"yajnakrit",
+	"yajni",
+	"yajnabhuk",
+	"yajnasadhanah",
+	"yajnantakrit",
+	"yajnaguhyam",
+	"annam",
+	"annadah",
+	"atmayonih",
+	"svayajatah",
+	"vaikhanah",
+	"samagayanah",
+	"devakinandanah",
+	"srashta",
+	"kshitishah",
+	"papanashanah",
+	"shankhabhrit",
+	"nandaki",
+	"chakri",
+	"sharngadhanva",
+	"gadadharah",
+	"rathangapani",
+	"akshobhyah",
+	"sarvapraharanayudhah"
+	};
+
+	srand(time(0));
+	int num = rand() % names.size();
+	//cout<<num<<endl;
+
+	return names[num];
+}
+
+
+
+int main(){
+	srand(time(0));
+	string name = name_picker();
+	//cout<<name<<endl;
+
+	int n = name.size();
+	cout<<"The length of the word is: "<<n<<endl;
+	cout<<"The first letter of the word is: "<<name[0]<<endl;
+
+	int count= 0;
+	string inputa;
+
+	vector<char> characters(n,'_');
+	characters[0] = name[0];
+	int char_count =0;
+	while(count<10){
+		 char_count =0;
+		cin>>inputa;
+		if(inputa.size() ==1){
+			for(int c =0;c<n;c++){
+				if(characters[c] != '_') continue;
+				if(name[c] == inputa[0]) {
+					characters[c] = inputa[0];
+					char_count++;
+				}
+				
+			}
+			if(char_count ==0) count++;
+			for(char c : characters) cout<<c<<' ';
+			cout<<"     | Remaining chances are: "<<10-count<<endl<<"------------------------------------------------------------"<<endl;
+			continue;
+		}else{
+
+			if(inputa == name){
+				cout<<"Bingo you got with "<<count<<"errors";
+				return 0;
+			}
+			else{
+				cout<<"Wrong"<<endl;
+				for(char c : characters) cout<<c<<' ';
+				cout<<"     | Remaining chances are: "<<10-count<<endl<<"------------------------------------------------------------"<<endl;
+			}
+			if(char_count ==0) count++;
+		}
+
+		
+
+	}
+
+	cout<<endl<<"The word was: ";
+	for(char c:name) cout<<c<<' ';
+	cout<<endl;
+	cout<<"Better luck next time"<<endl;
+
+}
